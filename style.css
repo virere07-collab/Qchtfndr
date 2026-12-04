@@ -19,3 +19,7 @@
 .cf-result { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 0; text-align: left; color: inherit; background: none; border: 0; font: inherit; cursor: pointer; overflow-wrap: anywhere; }
 .cf-result small { opacity: 0.65; }
 .cf-result mark { background: var(--SmartThemeQuoteColor, #fd5); color: #000; }
+.cf-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.cf-wrap { flex-wrap: wrap; }
+.cf-panel [aria-pressed="true"] { border-color: var(--SmartThemeQuoteColor, #8ab4f8); }
+.cf-panel .menu_button:disabled { opacity: 0.4; }

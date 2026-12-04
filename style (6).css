@@ -1,0 +1,21 @@
+.cf-panel {
+    position: fixed; top: 48px; left: 50%; transform: translateX(-50%); z-index: 4000;
+    display: flex; flex-direction: column; gap: 4px; box-sizing: border-box;
+    width: min(420px, calc(100vw - 12px)); max-height: 75vh; max-height: 75dvh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 8px; font-size: 0.9em; text-align: left; color: var(--SmartThemeBodyColor, #ddd);
+    background: var(--SmartThemeBlurTintColor, #222); border: 1px solid var(--SmartThemeBorderColor, #555); border-radius: 10px;
+}
+.cf-panel[hidden] { display: none; }
+.cf-panel > *, .cf-form > * { flex-shrink: 0; }
+.cf-form { display: flex; flex-direction: column; gap: 4px; }
+.cf-panel .text_pole { margin: 0; width: 100%; min-width: 0; }
+.cf-panel .menu_button { margin: 0; width: auto; padding: 4px 10px; white-space: nowrap; color: inherit; }
+.cf-panel hr { margin: 4px 0; }
+.cf-row { display: flex; align-items: center; gap: 4px; }
+.cf-row > b { flex: 1; }
+.cf-row > label { flex: 1; min-width: 0; margin: 0; }
+.cf-results { display: flex; flex-direction: column; gap: 6px; }
+.cf-card { display: flex; align-items: flex-start; gap: 4px; border-top: 1px solid var(--SmartThemeBorderColor, #555); padding-top: 6px; }
+.cf-result { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 0; text-align: left; color: inherit; background: none; border: 0; font: inherit; cursor: pointer; overflow-wrap: anywhere; }
+.cf-result small { opacity: 0.65; }
+.cf-result mark { background: var(--SmartThemeQuoteColor, #fd5); color: #000; }
